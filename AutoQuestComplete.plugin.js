@@ -2,10 +2,10 @@
  * @name AutoQuestComplete
  * @description Automatically completes multiple Discord quests simultaneously once accepted.
  * @version 1.0.4
- * @author @aamiaa & DexterDevKH
- * @authorLink https://github.com/DexterDevKH
- * @website https://github.com/DexterDevKH/AutoQuestComplete
- * @source https://raw.githubusercontent.com/DexterDevKH/AutoQuestComplete/main/AutoQuestComplete.plugin.js
+ * @author @aamiaa & Dexter-DevKH
+ * @authorLink https://github.com/Dexter-DevKH
+ * @website https://github.com/Dexter-DevKH/AutoQuestComplete
+ * @source https://raw.githubusercontent.com/Dexter-DevKH/AutoQuestComplete/main/AutoQuestComplete.plugin.js
  */
 
 const { Webpack, UI, Logger, Data, Utils, Patcher, React } = BdApi;
@@ -13,9 +13,9 @@ const { Webpack, UI, Logger, Data, Utils, Patcher, React } = BdApi;
 const PLUGIN = {
     name: "AutoQuestComplete",
     version: "1.0.4",
-    author: "DexterDevKH",
-    repo: "https://github.com/DexterDevKH/AutoQuestComplete",
-    rawUrl: "https://raw.githubusercontent.com/DexterDevKH/AutoQuestComplete/main/AutoQuestComplete.plugin.js",
+    author: "Dexter-DevKH",
+    repo: "https://github.com/Dexter-DevKH/AutoQuestComplete",
+    rawUrl: "https://raw.githubusercontent.com/Dexter-DevKH/AutoQuestComplete/main/AutoQuestComplete.plugin.js",
     changelog: [
         {
             title: "v1.0.4",

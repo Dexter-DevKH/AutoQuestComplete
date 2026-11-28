@@ -1,13 +1,13 @@
 // @name AutoQuestComplete
 // @description Automatically completes multiple Discord quests simultaneously once accepted (Sunbird port).
 // @version 1.3.1
-// @author @aamiaa & DexterDevKH
+// @author @aamiaa & Dexter-DevKH
 // @enabled true
 
 const PLUGIN = {
   name: "AutoQuestComplete",
   version: "1.3.1",
-  rawUrl: "https://raw.githubusercontent.com/DexterDevKH/AutoQuestComplete/main/AutoQuestComplete-Sunbird.js",
+  rawUrl: "https://raw.githubusercontent.com/Dexter-DevKH/AutoQuestComplete/main/AutoQuestComplete-Sunbird.js",
 };
 
 const STORAGE_UNSUPPORTED = "aqc_unsupported_quests";

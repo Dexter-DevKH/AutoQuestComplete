@@ -23,20 +23,20 @@ A plugin for **BetterDiscord** and **Sunbird (Phoenix)** that automatically comp
 
 ### BetterDiscord
 1. Download `AutoQuestComplete.plugin.js`:
-   - **Direct link:** [AutoQuestComplete.plugin.js](https://raw.githubusercontent.com/DexterDevKH/AutoQuestComplete/main/AutoQuestComplete.plugin.js) (press `Ctrl+S` / `Cmd+S` to save)
+   - **Direct link:** [AutoQuestComplete.plugin.js](https://raw.githubusercontent.com/Dexter-DevKH/AutoQuestComplete/main/AutoQuestComplete.plugin.js) (press `Ctrl+S` / `Cmd+S` to save)
    - **Terminal:**
      ```bash
-     curl -o AutoQuestComplete.plugin.js [https://raw.githubusercontent.com/DexterDevKH/AutoQuestComplete/main/AutoQuestComplete.plugin.js](https://raw.githubusercontent.com/DexterDevKH/AutoQuestComplete/main/AutoQuestComplete.plugin.js)
+     curl -o AutoQuestComplete.plugin.js [https://raw.githubusercontent.com/Dexter-DevKH/AutoQuestComplete/main/AutoQuestComplete.plugin.js](https://raw.githubusercontent.com/Dexter-DevKH/AutoQuestComplete/main/AutoQuestComplete.plugin.js)
      ```
 2. Move the file into your BetterDiscord `plugins` folder.
 3. Enable **AutoQuestComplete** in **User Settings → Plugins**.
 
 ### Sunbird (Phoenix)
 1. Download `AutoQuestComplete-Sunbird.js`:
-   - **Direct link:** [AutoQuestComplete-Sunbird.js](https://raw.githubusercontent.com/DexterDevKH/AutoQuestComplete/main/AutoQuestComplete-Sunbird.js)
+   - **Direct link:** [AutoQuestComplete-Sunbird.js](https://raw.githubusercontent.com/Dexter-DevKH/AutoQuestComplete/main/AutoQuestComplete-Sunbird.js)
    - **Terminal:**
      ```bash
-     curl -o AutoQuestComplete-Sunbird.js [https://raw.githubusercontent.com/DexterDevKH/AutoQuestComplete/main/AutoQuestComplete-Sunbird.js](https://raw.githubusercontent.com/DexterDevKH/AutoQuestComplete/main/AutoQuestComplete-Sunbird.js)
+     curl -o AutoQuestComplete-Sunbird.js [https://raw.githubusercontent.com/Dexter-DevKH/AutoQuestComplete/main/AutoQuestComplete-Sunbird.js](https://raw.githubusercontent.com/Dexter-DevKH/AutoQuestComplete/main/AutoQuestComplete-Sunbird.js)
      ```
 2. Open Discord → **User Settings → Sunbird** (or **Settings → Phoenix** on mobile).
 3. Install the plugin from the downloaded `.js` file (or paste the raw GitHub URL) and toggle it **ON**.
@@ -54,5 +54,5 @@ A plugin for **BetterDiscord** and **Sunbird (Phoenix)** that automatically comp
 
 ## Credits & License
 
-- Originally based on [aamiaa/CompleteDiscordQuest](https://github.com/aamiaa/CompleteDiscordQuest), rewritten and expanded for BetterDiscord and Sunbird by [@DexterDevKH](https://github.com/DexterDevKH).
+- Originally based on [aamiaa/CompleteDiscordQuest](https://github.com/aamiaa/CompleteDiscordQuest), rewritten and expanded for BetterDiscord and Sunbird by [@Dexter-DevKH](https://github.com/Dexter-DevKH).
 - Licensed under the [GPL-3.0 License](LICENSE).
