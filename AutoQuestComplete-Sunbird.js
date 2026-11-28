@@ -3,6 +3,7 @@
 // @version 1.3.1
 // @author @aamiaa & Dexter-DevKH
 // @enabled true
+// @permissions discord http gateway
 
 const PLUGIN = {
   name: "AutoQuestComplete",
