@@ -187,7 +187,9 @@ async function discordRequest(method, path, body) {
   }
 
   if (status >= 400) {
-    throw new Error(`HTTP ${status}: ${data?.message ?? "Request failed"}`);
+    const err = new Error(`HTTP ${status}: ${data?.message ?? "Request failed"}`);
+    err.status = status;
+    throw err;
   }
 
   return data;
@@ -452,8 +454,13 @@ class QuestRunner {
 
     for (const [questId, entry] of [...this._active.entries()]) {
       const latest = byId.get(questId);
-      if (!latest || QuestUtils.isCompleted(latest) || QuestUtils.isExpired(latest)) {
-        log.info(`Stopping "${entry.questName}" (completed or expired).`);
+      if (
+        !latest ||
+        !QuestUtils.isEnrolled(latest) ||
+        QuestUtils.isCompleted(latest) ||
+        QuestUtils.isExpired(latest)
+      ) {
+        log.info(`Stopping "${entry.questName}" (unenrolled, completed, or expired).`);
         this._finishEntry(questId);
       }
     }
@@ -643,8 +650,16 @@ class QuestRunner {
           } else if (entry.taskName === "PLAY_ACTIVITY") {
             await this._tickActivity(entry);
           }
+          entry.errorCount = 0;
         } catch (err) {
-          const backoff = err?.retryAfterMs ?? 15000;
+          if (err?.status === 403 || err?.status === 404) {
+            log.warn(`Stopping "${entry.questName}" (${err.message}).`);
+            this._finishEntry(entry.questId);
+            continue;
+          }
+          entry.errorCount = (entry.errorCount ?? 0) + 1;
+          const backoff =
+            err?.retryAfterMs ?? Math.min(120000, 15000 * Math.pow(2, Math.min(3, entry.errorCount - 1)));
           log.error(`Tick failed for "${entry.questName}" (retrying in ${Math.round(backoff / 1000)}s)`, err);
           entry.nextTickAt = Date.now() + backoff;
         } finally {
